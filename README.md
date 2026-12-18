@@ -35,6 +35,8 @@ Lists all the engineering blogs of companies across the world.
 * Anthropic Engineering https://www.anthropic.com/engineering
 * Airtable https://medium.com/airtable-eng
 * Anyscale https://www.anyscale.com/blog
+* Atlan https://blog.atlan.com/
+* Allen Institute for AI https://allenai.org/blog
 #### B companies
 * Blinkit https://blinkit.com/blog/category/all
 * BharatPe https://engineering.bharatpe.com/
@@ -44,6 +46,7 @@ Lists all the engineering blogs of companies across the world.
 * Booking.com https://blog.booking.com/
 * Bumble https://medium.com/bumble-tech
 * ByteDance https://se-research.bytedance.com/
+* Berkeley AI Research (BAIR) https://bair.berkeley.edu/blog/
 #### C companies
 * Cred https://engineering.cred.club/
 * Cars24 https://medium.com/cars24
@@ -59,6 +62,12 @@ Lists all the engineering blogs of companies across the world.
 * ClickHouse https://clickhouse.com/blog
 * Cohere https://cohere.com/blog
 * Cursor https://cursor.com/blog
+* Chargebee https://www.chargebee.com/blog/
+* CleverTap https://clevertap.com/blog/
+* CrowdStrike https://www.crowdstrike.com/en-us/blog/
+* Cisco Talos https://blog.talosintelligence.com/
+* Check Point Research https://research.checkpoint.com/
+* Cerebras https://www.cerebras.ai/blog
 #### D companies
 * Dream11 https://tech.dream11.in/blog
 * Delivery Hero https://tech.deliveryhero.com/
@@ -72,6 +81,8 @@ Lists all the engineering blogs of companies across the world.
 * Disney https://medium.com/disney-streaming
 * Dulingo https://blog.duolingo.com/hub/engineering/
 * DeepMind https://deepmind.google/discover/blog/
+* Dunzo https://medium.com/dunzo-tech
+* Doyensec https://blog.doyensec.com/
 #### E companies
 * Ebay https://innovation.ebayinc.com/tech/
 * Elastic https://www.elastic.co/blog
@@ -103,6 +114,8 @@ Lists all the engineering blogs of companies across the world.
 * Gurbhub https://bytes.grubhub.com/
 * Grammarly https://www.grammarly.com/blog/engineering/category/nlp-ml/
 * Google Developers https://developers.googleblog.com/
+* Google Project Zero https://googleprojectzero.blogspot.com/
+* Google Security Blog https://security.googleblog.com/
 #### H companies
 * Hasura https://hasura.io/blog
 * Hotstar https://blog.hotstar.com/
@@ -124,16 +137,20 @@ Lists all the engineering blogs of companies across the world.
 * Jane Street https://blog.janestreet.com/
 * JP Morgan Chase https://www.jpmorgan.com/technology/technology-blog
 * JetBrains https://blog.jetbrains.com/
+* Juspay https://juspay.io/blog
 #### K companies
 * Khan Academy https://blog.khanacademy.org/engineering/
 * Klarna https://engineering.klarna.com/
 * Kubernetes https://kubernetes.io/blog/
+* Kaspersky Securelist https://securelist.com/
 #### L companies
 * Licious https://tech.licious.com/
 * Lenskart https://blog.lenskart.com/lenskart-product/home
 * LinkedIn https://www.linkedin.com/blog/engineering, https://engineering.linkedin.com/
 * LY Corporation https://engineering.linecorp.com/en/blog
 * Lyft https://eng.lyft.com/
+* LangChain https://blog.langchain.dev/
+* LlamaIndex https://www.llamaindex.ai/blog
 #### M companies
 * Mobikwik https://blogs.mobikwik.com/
 * MPL https://techatmpl.com/
@@ -151,6 +168,9 @@ Lists all the engineering blogs of companies across the world.
 * Meta AI https://ai.meta.com/blog/
 * Modal https://modal.com/blog
 * Mozilla Hacks https://hacks.mozilla.org/
+* Microsoft Security Response Center https://msrc.microsoft.com/blog/
+* Mistral AI https://mistral.ai/news/
+* Microsoft Research https://www.microsoft.com/en-us/research/blog/
 #### N companies
 * Nobroker https://medium.com/nobroker-engineering
 * Netflix https://netflixtechblog.com/
@@ -162,11 +182,13 @@ Lists all the engineering blogs of companies across the world.
 * NYT https://open.nytimes.com/data/home
 * NetApp https://community.netapp.com/t5/Tech-ONTAP-Blogs/bg-p/techontap_blog
 * Netlify https://www.netlify.com/blog/
+* NCC Group Research https://research.nccgroup.com/
 #### O companies
 * Oyo https://tech.oyorooms.com/
 * Okta https://developer.okta.com/blog/
 * OpenAI Research https://openai.com/research/
 * OLX https://tech.olx.com/
+* OpenAI News https://openai.com/news/
 #### P companies
 * Porter https://blog.theporter.in/ - Mostly Inactive
 * Perfios https://perfiostechblog.com/
@@ -182,8 +204,12 @@ Lists all the engineering blogs of companies across the world.
 * Pulumi https://www.pulumi.com/blog/
 * Picnic https://blog.picnic.nl/
 * PlanetScale https://planetscale.com/blog
+* PortSwigger Research https://portswigger.net/research
+* Perplexity https://www.perplexity.ai/hub
+* Pinecone https://www.pinecone.io/blog/
 #### Q companies
 * Quora https://quoraengineering.quora.com/
+* Quarkslab https://blog.quarkslab.com/
 #### R companies
 * Rapido https://medium.com/rapido-labs
 * Rebel Foods https://www.rebelfoods.com/blogs/topics/technology
@@ -219,6 +245,10 @@ Lists all the engineering blogs of companies across the world.
 * Scribd https://tech.scribd.com/
 * Sentry https://blog.sentry.io/
 * Supabase https://supabase.com/blog
+* SANS Internet Storm Center https://isc.sans.edu/
+* Snyk https://snyk.io/blog/
+* Stability AI https://stability.ai/news
+* Scale AI https://scale.com/blog
 #### T companies
 * Tata 1mg https://medium.com/1mgofficial
 * Toptal https://www.toptal.com/developers/blog
@@ -235,6 +265,9 @@ Lists all the engineering blogs of companies across the world.
 * Tailscale https://tailscale.com/blog
 * Temporal https://temporal.io/blog
 * The Go Blog https://go.dev/blog/
+* Trail of Bits https://blog.trailofbits.com/
+* Together AI https://www.together.ai/blog
+* Thinking Machines https://thinkingmachines.ai/blog/
 #### U companies
 * Uniphore https://www.uniphore.com/blog/
 * upstox https://medium.com/upstox-engineering
@@ -242,6 +275,7 @@ Lists all the engineering blogs of companies across the world.
 * Urban Company https://medium.com/uc-engineering
 * Udaan https://medium.com/engineering-udaan
 * Uber https://www.uber.com/en-IN/blog/bangalore/engineering/
+* Unit 42 (Palo Alto Networks) https://unit42.paloaltonetworks.com/
 #### V companies
 * Vedantu https://tech.vedantu.com/
 * Velotio https://www.velotio.com/engineering-blog
@@ -254,8 +288,9 @@ Lists all the engineering blogs of companies across the world.
 * Weaviate https://weaviate.io/blog
 * Weights & Biases https://wandb.ai/fully-connected
 * Wise https://medium.com/wise-engineering
+* Wiz https://www.wiz.io/blog
 #### X companies
-
+* xAI https://x.ai/news
 #### Y companies
 * Yubi https://www.go-yubi.com/blog/yubi-technology/ - [Dec-2024]
 * Yelp https://engineeringblog.yelp.com/ - [Jan-2025]
@@ -271,6 +306,7 @@ Lists all the engineering blogs of companies across the world.
 * Zynga https://www.zynga.com/blogs/engineering - [Feb-2022]
 * Zalando https://engineering.zalando.com/ - [Jan-2025]
 * Zapier https://zapier.com/engineering
+* Zoho https://www.zoho.com/blog/
 
 ### Personal technical blogs
 * Martin Fowler https://martinfowler.com/
