@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Annotate each blog entry in README.md with the month of its latest post.
+"""Annotate each blog entry in README.md with the date of its latest post.
 
-Entry format:  * Name https://blog.example.com/[, https://other.example.com/] [- note] [- [Mon-YYYY]]
-The trailing "- [Mon-YYYY]" token is added/updated; any other note is preserved.
+Entry format:  * Name https://blog.example.com/[, https://other.example.com/] [- note] [- [D-Mon-YYYY]]
+The trailing "- [D-Mon-YYYY]" token is added/updated; any other note is preserved.
 Entries whose feed can't be found or read are left untouched.
 """
 import concurrent.futures as cf, datetime as dt, json, os, re, sys
@@ -16,7 +16,7 @@ CACHE = os.environ.get("FEED_CACHE", os.path.join(ROOT, ".github", "feed-cache.j
 TIMEOUT = 20
 COMMON = ["feed", "rss", "feed.xml", "rss.xml", "atom.xml", "index.xml", "feed/", "rss/"]
 ENTRY = re.compile(r"^(\*\s+.+?)\s+(https?://[^\s,]+(?:,\s*https?://[^\s,]+)*)(.*)$")
-DATE_TAG = re.compile(r"\s+-\s+\[([A-Z][a-z]{2})-(\d{4})\]\s*$")
+DATE_TAG = re.compile(r"\s+-\s+\[(?:(\d{1,2})-)?([A-Z][a-z]{2})-(\d{4})\]\s*$")  # [18-Dec-2026] or legacy [Dec-2026]
 MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
 
 sess = requests.Session()
@@ -85,8 +85,10 @@ def latest(url, cache):
     return max(dates) if dates else None
 
 
-def tag_key(m):  # (year, month) of an existing tag
-    return (int(m.group(2)), MONTHS.index(m.group(1)) + 1) if m and m.group(1) in MONTHS else (0, 0)
+def tag_key(m):  # (year, month, day) of an existing tag; legacy month-only tags have day 0
+    if not m or m.group(2) not in MONTHS:
+        return (0, 0, 0)
+    return (int(m.group(3)), MONTHS.index(m.group(2)) + 1, int(m.group(1) or 0))
 
 
 def main():
@@ -115,9 +117,9 @@ def main():
         m = ENTRY.match(lines[i])
         name, urltxt, rest = m.groups()
         old = DATE_TAG.search(rest)
-        if tag_key(old) > (d.year, d.month):  # never move the date backwards
+        if tag_key(old) > (d.year, d.month, d.day):  # never move the date backwards
             continue
-        new_tag = f" - [{MONTHS[d.month-1]}-{d.year}]"
+        new_tag = f" - [{d.day}-{MONTHS[d.month-1]}-{d.year}]"
         new = f"{name} {urltxt}{DATE_TAG.sub('', rest).rstrip()}{new_tag}"
         if new != lines[i]:
             lines[i] = new
