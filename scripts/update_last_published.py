@@ -13,7 +13,8 @@ from bs4 import BeautifulSoup
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 README = os.environ.get("README", os.path.join(ROOT, "README.md"))
 CACHE = os.environ.get("FEED_CACHE", os.path.join(ROOT, ".github", "feed-cache.json"))
-TIMEOUT = 20
+TIMEOUT = (5, 12)   # connect, read seconds
+BLOG_BUDGET = 40    # max seconds spent hunting for one blog's feed
 COMMON = ["feed", "rss", "feed.xml", "rss.xml", "atom.xml", "index.xml", "feed/", "rss/"]
 ENTRY = re.compile(r"^(\*\s+.+?)\s+(https?://[^\s,]+(?:,\s*https?://[^\s,]+)*)(.*)$")
 DATE_TAG = re.compile(r"\s+-\s+\[(?:(\d{1,2})-)?([A-Z][a-z]{2})-(\d{4})\]\s*$")  # [18-Dec-2026] or legacy [Dec-2026]
@@ -60,13 +61,19 @@ def latest(url, cache):
         except Exception as ex:
             feed, err = None, f"cached feed failed: {str(ex)[:80]}"
     if feed is None:
-        tried = set()
+        tried, start = set(), time.monotonic()
         for c in candidates(url):
             if c in tried:
                 continue
+            if time.monotonic() - start > BLOG_BUDGET:
+                err = "gave up: took too long finding a feed"
+                break
             tried.add(c)
             try:
                 feed = parse(c)
+            except (requests.ConnectionError, requests.Timeout) as ex:
+                err = f"site unreachable ({type(ex).__name__})"
+                break  # host is down or blocking us; more guesses won't help
             except Exception as ex:
                 err = f"no feed found (last error: {str(ex)[:90]})"
                 continue
@@ -119,7 +126,7 @@ def main():
     print(f"Found {len(jobs)} entries ({len(urls)} URLs), {len(cache)} feeds cached", flush=True)
     results, ok = {}, 0
     print("::group::Checking blogs", flush=True)
-    with cf.ThreadPoolExecutor(16) as ex:
+    with cf.ThreadPoolExecutor(32) as ex:
         futs = {ex.submit(latest, u, cache): u for u in urls}
         for n, fut in enumerate(cf.as_completed(futs), 1):
             u = futs[fut]
