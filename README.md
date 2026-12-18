@@ -1,6 +1,8 @@
 # Engineering Blogs Masterlist
 Lists all the engineering blogs of companies across the world.
 
+Entries ending in `- [Mon-YYYY]` show the month of the blog's latest post. A daily GitHub Action (`.github/workflows/last-published.yml`) updates them from each blog's RSS/Atom feed; blogs with no discoverable feed are left unchanged.
+
 ### [Companies](#companies-1) | [Personal technical blogs](#personal-technical-blogs)
 |     |     |     |     |     |     |     |     |     |
 |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |
