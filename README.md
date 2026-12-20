@@ -19,7 +19,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Acko https://ackology.acko.com/ - [24-Dec-2025]
 * apna https://medium.com/apna-technology-blog - [10-Dec-2025]
 * Asana https://blog.asana.com/category/eng/
-* Atlassian https://www.atlassian.com/blog/atlassian-engineering - [19-Dec-2026]
+* Atlassian https://www.atlassian.com/blog/atlassian-engineering - [20-Dec-2026]
 * Airbnb https://medium.com/airbnb-engineering - [17-Nov-2026]
 * Acast https://medium.com/acast-tech - [24-Nov-2021]
 * Auth0 https://auth0.com/blog/ - [18-Dec-2026]
@@ -151,7 +151,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * LinkedIn https://www.linkedin.com/blog/engineering, https://engineering.linkedin.com/
 * LY Corporation https://engineering.linecorp.com/en/blog
 * Lyft https://eng.lyft.com/ - [16-Dec-2026]
-* LangChain https://blog.langchain.dev/ - [18-Dec-2026]
+* LangChain https://blog.langchain.dev/ - [19-Dec-2026]
 * LlamaIndex https://www.llamaindex.ai/blog
 #### M companies
 * Mobikwik https://blogs.mobikwik.com/ - [23-Aug-2024]
@@ -175,7 +175,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Microsoft Research https://www.microsoft.com/en-us/research/blog/ - [14-Dec-2026]
 #### N companies
 * Nobroker https://medium.com/nobroker-engineering - [17-Jun-2022]
-* Netflix https://netflixtechblog.com/ - [15-Dec-2026]
+* Netflix https://netflixtechblog.com/ - [19-Dec-2026]
 * NVIDIA https://developer.nvidia.com/blog/ - [18-Dec-2026]
 * Nextdoor https://engblog.nextdoor.com/ - [23-Nov-2026]
 * Notion https://www.notion.com/blog/topic/tech
@@ -279,10 +279,10 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Uber https://www.uber.com/en-IN/blog/bangalore/engineering/
 * Unit 42 (Palo Alto Networks) https://unit42.paloaltonetworks.com/ - [18-Dec-2026]
 #### V companies
-* Vedantu https://tech.vedantu.com/ - [1-Jan-1] - [1-Jan-1]
+* Vedantu https://tech.vedantu.com/ - [1-Jan-1] - [1-Jan-1] - [1-Jan-1]
 * Velotio https://www.velotio.com/engineering-blog
 * Vimeo https://medium.com/vimeo-engineering-blog
-* Vercel https://vercel.com/blog - [18-Dec-2026]
+* Vercel https://vercel.com/blog - [19-Dec-2026]
 #### W companies
 * Wix https://www.wix.engineering/blog
 * Wayfair https://www.aboutwayfair.com/careers/tech-blog
@@ -316,7 +316,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Dan Luu https://danluu.com/ - [2-Nov-2026]
 * Joel on Software https://www.joelonsoftware.com/ - [19-Dec-2022]
 * Coding Horror (Jeff Atwood) https://blog.codinghorror.com/ - [28-Oct-2026]
-* Simon Willison https://simonwillison.net/ - [18-Dec-2026]
+* Simon Willison https://simonwillison.net/ - [19-Dec-2026]
 * Dan Abramov (Overreacted) https://overreacted.io/ - [18-Sep-2026]
 * Josh W. Comeau https://www.joshwcomeau.com/ - [1-Dec-2026]
 * Kent C. Dodds https://kentcdodds.com/blog - [24-Sep-2026]
@@ -326,7 +326,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Hillel Wayne https://www.hillelwayne.com/ - [1-Sep-2026]
 * Lilian Weng https://lilianweng.github.io/ - [4-Jul-2026]
 * Andrej Karpathy https://karpathy.github.io/ - [12-Feb-2026]
-* Sebastian Raschka https://magazine.sebastianraschka.com/ - [12-Dec-2026]
+* Sebastian Raschka https://magazine.sebastianraschka.com/ - [19-Dec-2026]
 * Chip Huyen https://huyenchip.com/blog/ - [16-Jan-2025]
 * Eugene Yan https://eugeneyan.com/writing/ - [12-Dec-2026]
 * Jay Alammar https://jalammar.github.io/ - [26-Mar-2025]
@@ -346,7 +346,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Murat Demirbas https://muratbuffalo.blogspot.com/ - [9-Dec-2026]
 * Marc Brooker https://brooker.co.za/blog/ - [8-Dec-2026]
 * Werner Vogels (All Things Distributed) https://www.allthingsdistributed.com/ - [17-Dec-2026]
-* ByteByteGo https://blog.bytebytego.com/ - [17-Dec-2026]
+* ByteByteGo https://blog.bytebytego.com/ - [19-Dec-2026]
 * Patrick McKenzie (Kalzumeus) https://www.kalzumeus.com/ - [25-Nov-2026]
 * Nikita Prokopov https://tonsky.me/ - [22-Nov-2026]
 * Thorsten Ball https://thorstenball.com/blog/ - [19-Sep-2026]
