@@ -19,7 +19,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Acko https://ackology.acko.com/ - [24-Dec-2025]
 * apna https://medium.com/apna-technology-blog - [10-Dec-2025]
 * Asana https://blog.asana.com/category/eng/
-* Atlassian https://www.atlassian.com/blog/atlassian-engineering - [27-Dec-2026]
+* Atlassian https://www.atlassian.com/blog/atlassian-engineering - [28-Dec-2026]
 * Airbnb https://medium.com/airbnb-engineering - [17-Nov-2026]
 * Acast https://medium.com/acast-tech - [24-Nov-2021]
 * Auth0 https://auth0.com/blog/ - [22-Dec-2026]
@@ -82,7 +82,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Dropbox https://dropbox.tech/ - [23-Dec-2026]
 * Disney https://medium.com/disney-streaming - [28-Feb-2023]
 * Dulingo https://blog.duolingo.com/hub/engineering/ - [24-Dec-2026]
-* DeepMind https://deepmind.google/discover/blog/ - [22-Dec-2026]
+* DeepMind https://deepmind.google/discover/blog/ - [27-Dec-2026]
 * Dunzo https://medium.com/dunzo-tech
 * Doyensec https://blog.doyensec.com/ - [13-Dec-2026]
 #### E companies
@@ -102,7 +102,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Fly.io https://fly.io/blog/ - [23-Dec-2026]
 #### G companies
 * Games24x7 https://medium.com/@Games24x7Tech - [27-Aug-2025]
-* Groww https://tech.groww.in/ - [8-Dec-2026]
+* Groww https://tech.groww.in/ - [28-Dec-2026]
 * Glance https://engg.glance.com/ - [25-Nov-2026]
 * Google Research https://research.google/blog/ - [23-Dec-2026]
 * GitLab https://about.gitlab.com/blog/categories/engineering/ - [17-Dec-2026]
@@ -138,13 +138,13 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 #### J companies
 * Jane Street https://blog.janestreet.com/ - [9-Dec-2026]
 * JP Morgan Chase https://www.jpmorgan.com/technology/technology-blog
-* JetBrains https://blog.jetbrains.com/ - [23-Dec-2026]
+* JetBrains https://blog.jetbrains.com/ - [28-Dec-2026]
 * Juspay https://juspay.io/blog
 #### K companies
 * Khan Academy https://blog.khanacademy.org/engineering/ - [23-Mar-2026]
 * Klarna https://engineering.klarna.com/ - [30-Mar-2026]
 * Kubernetes https://kubernetes.io/blog/ - [23-Dec-2026]
-* Kaspersky Securelist https://securelist.com/ - [24-Dec-2026]
+* Kaspersky Securelist https://securelist.com/ - [28-Dec-2026]
 #### L companies
 * Licious https://tech.licious.com/ - [2-Jul-2025]
 * Lenskart https://blog.lenskart.com/lenskart-product/home
@@ -279,7 +279,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Uber https://www.uber.com/en-IN/blog/bangalore/engineering/
 * Unit 42 (Palo Alto Networks) https://unit42.paloaltonetworks.com/ - [23-Dec-2026]
 #### V companies
-* Vedantu https://tech.vedantu.com/ - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1]
+* Vedantu https://tech.vedantu.com/ - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1]
 * Velotio https://www.velotio.com/engineering-blog
 * Vimeo https://medium.com/vimeo-engineering-blog
 * Vercel https://vercel.com/blog - [26-Dec-2026]
@@ -316,7 +316,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Dan Luu https://danluu.com/ - [2-Nov-2026]
 * Joel on Software https://www.joelonsoftware.com/ - [19-Dec-2022]
 * Coding Horror (Jeff Atwood) https://blog.codinghorror.com/ - [28-Oct-2026]
-* Simon Willison https://simonwillison.net/ - [26-Dec-2026]
+* Simon Willison https://simonwillison.net/ - [27-Dec-2026]
 * Dan Abramov (Overreacted) https://overreacted.io/ - [18-Sep-2026]
 * Josh W. Comeau https://www.joshwcomeau.com/ - [1-Dec-2026]
 * Kent C. Dodds https://kentcdodds.com/blog - [24-Sep-2026]
@@ -335,7 +335,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Will Larson (Irrational Exuberance) https://lethain.com/ - [20-Dec-2026]
 * Troy Hunt https://www.troyhunt.com/ - [21-Dec-2026]
 * Krebs on Security https://krebsonsecurity.com/ - [21-Dec-2026]
-* Bruce Schneier https://www.schneier.com/ - [25-Dec-2026]
+* Bruce Schneier https://www.schneier.com/ - [28-Dec-2026]
 * swyx https://www.swyx.io/ - [6-Dec-2026]
 * Jeff Geerling https://www.jeffgeerling.com/blog - [24-Dec-2026]
 * Xe Iaso https://xeiaso.net/blog/
