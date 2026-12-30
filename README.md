@@ -19,7 +19,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Acko https://ackology.acko.com/ - [24-Dec-2025]
 * apna https://medium.com/apna-technology-blog - [10-Dec-2025]
 * Asana https://blog.asana.com/category/eng/
-* Atlassian https://www.atlassian.com/blog/atlassian-engineering - [29-Dec-2026]
+* Atlassian https://www.atlassian.com/blog/atlassian-engineering - [30-Dec-2026]
 * Airbnb https://medium.com/airbnb-engineering - [17-Nov-2026]
 * Acast https://medium.com/acast-tech - [24-Nov-2021]
 * Auth0 https://auth0.com/blog/ - [22-Dec-2026]
@@ -73,7 +73,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 #### D companies
 * Dream11 https://tech.dream11.in/blog - [29-Oct-2024]
 * Delivery Hero https://tech.deliveryhero.com/
-* Databricks https://www.databricks.com/blog/category/engineering - [21-Dec-2026]
+* Databricks https://www.databricks.com/blog/category/engineering - [29-Dec-2026]
 * Doordash https://careersatdoordash.com/career-areas/engineering/
 * Deliveroo https://deliveroo.engineering/ - [23-Nov-2026]
 * Datadog https://www.datadoghq.com/blog/engineering/ - [17-Dec-2026]
@@ -81,7 +81,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Docker https://www.docker.com/blog/ - [22-Dec-2026]
 * Dropbox https://dropbox.tech/ - [23-Dec-2026]
 * Disney https://medium.com/disney-streaming - [28-Feb-2023]
-* Dulingo https://blog.duolingo.com/hub/engineering/ - [24-Dec-2026]
+* Dulingo https://blog.duolingo.com/hub/engineering/ - [29-Dec-2026]
 * DeepMind https://deepmind.google/discover/blog/ - [27-Dec-2026]
 * Dunzo https://medium.com/dunzo-tech
 * Doyensec https://blog.doyensec.com/ - [13-Dec-2026]
@@ -106,7 +106,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Glance https://engg.glance.com/ - [25-Nov-2026]
 * Google Research https://research.google/blog/ - [23-Dec-2026]
 * GitLab https://about.gitlab.com/blog/categories/engineering/ - [17-Dec-2026]
-* GitHub https://githubengineering.com/, https://github.blog/engineering/ - [28-Dec-2026]
+* GitHub https://githubengineering.com/, https://github.blog/engineering/ - [29-Dec-2026]
 * Grab https://engineering.grab.com/ - [23-Dec-2026]
 * Grafana https://grafana.com/blog/ - [28-Dec-2026]
 * Groupon https://medium.com/groupon-eng - [16-Jun-2023]
@@ -143,7 +143,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 #### K companies
 * Khan Academy https://blog.khanacademy.org/engineering/ - [23-Mar-2026]
 * Klarna https://engineering.klarna.com/ - [30-Mar-2026]
-* Kubernetes https://kubernetes.io/blog/ - [23-Dec-2026]
+* Kubernetes https://kubernetes.io/blog/ - [29-Dec-2026]
 * Kaspersky Securelist https://securelist.com/ - [28-Dec-2026]
 #### L companies
 * Licious https://tech.licious.com/ - [2-Jul-2025]
@@ -222,7 +222,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Rapid https://rapidapi.com/blog/
 * Rippibank https://medium.com/@rappibank - [4-Nov-2021]
 * Rippling https://www.rippling.com/blog/topics?topics=engineering
-* Redis https://redis.io/blog/ - [21-Dec-2026]
+* Redis https://redis.io/blog/ - [28-Dec-2026]
 * Replit https://blog.replit.com/ - [23-Dec-2026]
 * Robinhood https://medium.com/robinhood-engineering - [7-Jun-2023]
 * Rust https://blog.rust-lang.org/ - [24-Dec-2026]
@@ -279,7 +279,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Uber https://www.uber.com/en-IN/blog/bangalore/engineering/
 * Unit 42 (Palo Alto Networks) https://unit42.paloaltonetworks.com/ - [28-Dec-2026]
 #### V companies
-* Vedantu https://tech.vedantu.com/ - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1]
+* Vedantu https://tech.vedantu.com/ - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1]
 * Velotio https://www.velotio.com/engineering-blog
 * Vimeo https://medium.com/vimeo-engineering-blog
 * Vercel https://vercel.com/blog - [26-Dec-2026]
@@ -308,7 +308,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Zynga https://www.zynga.com/blogs/engineering - [Feb-2022]
 * Zalando https://engineering.zalando.com/ - [1-Dec-2026]
 * Zapier https://zapier.com/engineering - [23-Dec-2026]
-* Zoho https://www.zoho.com/blog/ - [28-Dec-2026]
+* Zoho https://www.zoho.com/blog/ - [29-Dec-2026]
 
 ### Personal technical blogs
 * Martin Fowler https://martinfowler.com/
@@ -316,7 +316,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Dan Luu https://danluu.com/ - [2-Nov-2026]
 * Joel on Software https://www.joelonsoftware.com/ - [19-Dec-2022]
 * Coding Horror (Jeff Atwood) https://blog.codinghorror.com/ - [28-Oct-2026]
-* Simon Willison https://simonwillison.net/ - [27-Dec-2026]
+* Simon Willison https://simonwillison.net/ - [30-Dec-2026]
 * Dan Abramov (Overreacted) https://overreacted.io/ - [18-Sep-2026]
 * Josh W. Comeau https://www.joshwcomeau.com/ - [1-Dec-2026]
 * Kent C. Dodds https://kentcdodds.com/blog - [24-Sep-2026]
@@ -334,7 +334,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Charity Majors https://charity.wtf/ - [8-Oct-2026]
 * Will Larson (Irrational Exuberance) https://lethain.com/ - [20-Dec-2026]
 * Troy Hunt https://www.troyhunt.com/ - [21-Dec-2026]
-* Krebs on Security https://krebsonsecurity.com/ - [21-Dec-2026]
+* Krebs on Security https://krebsonsecurity.com/ - [29-Dec-2026]
 * Bruce Schneier https://www.schneier.com/ - [29-Dec-2026]
 * swyx https://www.swyx.io/ - [29-Dec-2026]
 * Jeff Geerling https://www.jeffgeerling.com/blog - [24-Dec-2026]
@@ -342,7 +342,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Mitchell Hashimoto https://mitchellh.com/writing - [6-Nov-2026]
 * Armin Ronacher https://lucumr.pocoo.org/ - [27-Dec-2026]
 * Nelson Elhage https://blog.nelhage.com/ - [23-Mar-2026]
-* Cindy Sridharan https://copyconstruct.medium.com/ - [10-Oct-2026]
+* Cindy Sridharan https://copyconstruct.medium.com/ - [30-Dec-2026]
 * Murat Demirbas https://muratbuffalo.blogspot.com/ - [24-Dec-2026]
 * Marc Brooker https://brooker.co.za/blog/ - [8-Dec-2026]
 * Werner Vogels (All Things Distributed) https://www.allthingsdistributed.com/ - [17-Dec-2026]
