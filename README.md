@@ -19,7 +19,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Acko https://ackology.acko.com/ - [24-Dec-2025]
 * apna https://medium.com/apna-technology-blog - [10-Dec-2025]
 * Asana https://blog.asana.com/category/eng/
-* Atlassian https://www.atlassian.com/blog/atlassian-engineering - [1-Jan-2027]
+* Atlassian https://www.atlassian.com/blog/atlassian-engineering - [2-Jan-2027]
 * Airbnb https://medium.com/airbnb-engineering - [17-Nov-2026]
 * Acast https://medium.com/acast-tech - [24-Nov-2021]
 * Auth0 https://auth0.com/blog/ - [22-Dec-2026]
@@ -127,7 +127,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Human https://www.humansecurity.com/tech-engineering-blog/
 * HashiCorp https://www.hashicorp.com/blog - [11-Dec-2026]
 * Honeycomb https://www.honeycomb.io/blog
-* Hugging Face https://huggingface.co/blog - [30-Dec-2026]
+* Hugging Face https://huggingface.co/blog - [31-Dec-2026]
 #### I companies
 * Inmobi https://technology.inmobi.com/
 * Indeed https://engineering.indeedblog.com/blog/ - [12-Aug-2026]
@@ -247,7 +247,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Scribd https://tech.scribd.com/ - [11-Jul-2026]
 * Sentry https://blog.sentry.io/ - [15-Dec-2026]
 * Supabase https://supabase.com/blog - [1-Jan-2027]
-* SANS Internet Storm Center https://isc.sans.edu/ - [31-Dec-2026]
+* SANS Internet Storm Center https://isc.sans.edu/ - [1-Jan-2027]
 * Snyk https://snyk.io/blog/ - [30-Dec-2026]
 * Stability AI https://stability.ai/news - [17-Dec-2026]
 * Scale AI https://scale.com/blog
@@ -279,10 +279,10 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Uber https://www.uber.com/en-IN/blog/bangalore/engineering/
 * Unit 42 (Palo Alto Networks) https://unit42.paloaltonetworks.com/ - [31-Dec-2026]
 #### V companies
-* Vedantu https://tech.vedantu.com/ - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1]
+* Vedantu https://tech.vedantu.com/ - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1] - [1-Jan-1]
 * Velotio https://www.velotio.com/engineering-blog
 * Vimeo https://medium.com/vimeo-engineering-blog
-* Vercel https://vercel.com/blog - [30-Dec-2026]
+* Vercel https://vercel.com/blog - [1-Jan-2027]
 #### W companies
 * Wix https://www.wix.engineering/blog
 * Wayfair https://www.aboutwayfair.com/careers/tech-blog
@@ -316,7 +316,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Dan Luu https://danluu.com/ - [2-Nov-2026]
 * Joel on Software https://www.joelonsoftware.com/ - [19-Dec-2022]
 * Coding Horror (Jeff Atwood) https://blog.codinghorror.com/ - [28-Oct-2026]
-* Simon Willison https://simonwillison.net/ - [1-Jan-2027]
+* Simon Willison https://simonwillison.net/ - [2-Jan-2027]
 * Dan Abramov (Overreacted) https://overreacted.io/ - [18-Sep-2026]
 * Josh W. Comeau https://www.joshwcomeau.com/ - [1-Dec-2026]
 * Kent C. Dodds https://kentcdodds.com/blog - [24-Sep-2026]
@@ -326,7 +326,7 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Hillel Wayne https://www.hillelwayne.com/ - [1-Sep-2026]
 * Lilian Weng https://lilianweng.github.io/ - [4-Jul-2026]
 * Andrej Karpathy https://karpathy.github.io/ - [12-Feb-2026]
-* Sebastian Raschka https://magazine.sebastianraschka.com/ - [31-Dec-2026]
+* Sebastian Raschka https://magazine.sebastianraschka.com/ - [2-Jan-2027]
 * Chip Huyen https://huyenchip.com/blog/ - [16-Jan-2025]
 * Eugene Yan https://eugeneyan.com/writing/ - [26-Dec-2026]
 * Jay Alammar https://jalammar.github.io/ - [26-Mar-2025]
@@ -335,12 +335,12 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Will Larson (Irrational Exuberance) https://lethain.com/ - [20-Dec-2026]
 * Troy Hunt https://www.troyhunt.com/ - [31-Dec-2026]
 * Krebs on Security https://krebsonsecurity.com/ - [29-Dec-2026]
-* Bruce Schneier https://www.schneier.com/ - [31-Dec-2026]
+* Bruce Schneier https://www.schneier.com/ - [1-Jan-2027]
 * swyx https://www.swyx.io/ - [29-Dec-2026]
 * Jeff Geerling https://www.jeffgeerling.com/blog - [31-Dec-2026]
 * Xe Iaso https://xeiaso.net/blog/
 * Mitchell Hashimoto https://mitchellh.com/writing - [6-Nov-2026]
-* Armin Ronacher https://lucumr.pocoo.org/ - [27-Dec-2026]
+* Armin Ronacher https://lucumr.pocoo.org/ - [1-Jan-2027]
 * Nelson Elhage https://blog.nelhage.com/ - [23-Mar-2026]
 * Cindy Sridharan https://copyconstruct.medium.com/ - [30-Dec-2026]
 * Murat Demirbas https://muratbuffalo.blogspot.com/ - [24-Dec-2026]
@@ -350,4 +350,4 @@ Entries ending in `- [D-Mon-YYYY]` (e.g. `[18-Dec-2026]`) show the date of the b
 * Patrick McKenzie (Kalzumeus) https://www.kalzumeus.com/ - [25-Nov-2026]
 * Nikita Prokopov https://tonsky.me/ - [22-Nov-2026]
 * Thorsten Ball https://thorstenball.com/blog/ - [19-Sep-2026]
-* Vicki Boykis https://vickiboykis.com/ - [29-Oct-2026]
+* Vicki Boykis https://vickiboykis.com/ - [1-Jan-2027]
